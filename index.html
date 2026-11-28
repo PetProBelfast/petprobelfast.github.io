@@ -48,6 +48,16 @@
   }
   .layer{position:relative;z-index:2;}
 
+  /* nav */
+  nav.topnav{position:sticky;top:0;z-index:20;display:flex;align-items:center;justify-content:space-between;padding:14px 22px;background:rgba(0,0,0,.72);backdrop-filter:blur(10px);border-bottom:1px solid var(--line);}
+  nav.topnav .brand{font-family:'Fredoka';font-size:1.15rem;}
+  nav.topnav .brand .b{color:var(--blue);}nav.topnav .brand .o{color:var(--orange);}
+  nav.topnav .links{display:flex;gap:6px;flex-wrap:wrap;}
+  nav.topnav a{color:var(--muted);text-decoration:none;font-weight:600;font-size:.95rem;padding:7px 13px;border-radius:9px;transition:background .15s,color .15s;}
+  nav.topnav a:hover{color:#fff;background:rgba(255,255,255,.06);}
+  nav.topnav a.active{color:#fff;background:rgba(46,163,232,.18);}
+  @media(max-width:560px){nav.topnav{flex-direction:column;gap:10px;align-items:flex-start;}}
+
   /* rising bubbles */
   .bubbles{position:fixed;inset:0;z-index:1;pointer-events:none;overflow:hidden;}
   .bubbles span{
@@ -132,6 +142,15 @@
   <img class="bg-fish" src="fish.png" alt="">
   <div class="bubbles" id="bubbles"></div>
   <div class="layer">
+
+    <nav class="topnav">
+      <span class="brand"><span class="b">PET</span> <span class="o">PRO</span> BELFAST</span>
+      <span class="links">
+        <a href="index.html" class="active">Home</a>
+        <a href="returns.html">Returns</a>
+        <a href="belfast-employment-application.html">Employment</a>
+      </span>
+    </nav>
 
     <section class="hero">
       <img class="card" src="petpro-belfast-logo.png" alt="Pet Pro Belfast — 38 Starrett Dr, Belfast, ME · (207) 218-1888">
