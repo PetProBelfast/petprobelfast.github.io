@@ -3,8 +3,41 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Pet Pro Belfast — Pet Supplies in Belfast, Maine</title>
-<meta name="description" content="Pet Pro Belfast — your local pet supply store at 38 Starrett Dr, Belfast, ME. Hours, directions, and phone.">
+<title>Pet Pro Belfast — Pet Store &amp; Aquarium Supplies in Belfast, ME</title>
+<meta name="description" content="Pet Pro Belfast is a locally owned pet store at 38 Starrett Dr, Belfast, Maine — aquarium fish and fish-tank supplies, plus food and gear for dogs, cats, and small pets. Call (207) 218-1888.">
+<link rel="canonical" href="https://petprobelfast.github.io/">
+<meta name="geo.region" content="US-ME">
+<meta name="geo.placename" content="Belfast, Maine">
+<!-- Social sharing (Facebook, etc.) -->
+<meta property="og:type" content="website">
+<meta property="og:title" content="Pet Pro Belfast — Pet Store &amp; Aquarium Supplies in Belfast, ME">
+<meta property="og:description" content="Locally owned pet store in Belfast, Maine. Aquarium fish &amp; supplies, plus food and gear for dogs, cats, and small pets.">
+<meta property="og:image" content="https://petprobelfast.github.io/petpro-belfast-logo.png">
+<meta property="og:url" content="https://petprobelfast.github.io/">
+<meta name="twitter:card" content="summary_large_image">
+<!-- Structured data: tells Google this is a pet store with address & hours -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "PetStore",
+  "name": "Pet Pro Belfast",
+  "image": "https://petprobelfast.github.io/petpro-belfast-logo.png",
+  "url": "https://petprobelfast.github.io/",
+  "telephone": "+1-207-218-1888",
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "38 Starrett Dr",
+    "addressLocality": "Belfast",
+    "addressRegion": "ME",
+    "postalCode": "04915",
+    "addressCountry": "US"
+  },
+  "openingHoursSpecification": [
+    { "@type": "OpeningHoursSpecification", "dayOfWeek": ["Monday","Tuesday","Wednesday","Thursday","Friday","Saturday"], "opens": "10:00", "closes": "18:00" },
+    { "@type": "OpeningHoursSpecification", "dayOfWeek": "Sunday", "opens": "11:00", "closes": "17:00" }
+  ]
+}
+</script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
@@ -96,6 +129,8 @@
   .btn.dir{background:linear-gradient(90deg,var(--blue),var(--blue-dk));color:#03121f;box-shadow:0 10px 30px rgba(46,163,232,.3);}
   .btn:hover{transform:translateY(-3px);}
 
+  .intro{max-width:620px;margin:22px auto 0;padding:0 20px;text-align:center;color:var(--muted);font-size:1.02rem;line-height:1.6;}
+
   /* ---------- CONTENT ---------- */
   .wrap{max-width:900px;margin:0 auto;padding:30px 20px 0;}
   .cards{display:grid;grid-template-columns:1fr 1fr;gap:20px;}
@@ -153,7 +188,7 @@
     </nav>
 
     <section class="hero">
-      <img class="card" src="petpro-belfast-logo.png" alt="Pet Pro Belfast — 38 Starrett Dr, Belfast, ME · (207) 218-1888">
+      <img class="card" src="petpro-belfast-logo.png" alt="Pet Pro Belfast pet store — 38 Starrett Dr, Belfast, ME · (207) 218-1888">
       <div class="status-row">
         <div class="badge-open" id="status"><span class="dot"></span><span id="statusText">Checking hours…</span></div>
       </div>
@@ -161,6 +196,7 @@
         <a class="btn call" href="tel:+12072181888">📞 Call (207) 218-1888</a>
         <a class="btn dir" href="https://maps.google.com/?q=38+Starrett+Dr,+Belfast,+ME+04915" target="_blank" rel="noopener">📍 Get Directions</a>
       </div>
+      <p class="intro">Pet Pro Belfast is a locally owned pet store in Belfast, Maine — freshwater &amp; saltwater aquarium fish and supplies, plus food and gear for dogs, cats, and small pets.</p>
     </section>
 
     <div class="wrap">
